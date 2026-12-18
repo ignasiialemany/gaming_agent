@@ -1,0 +1,32 @@
+[project]
+name = "kaggle-gaming-agent"
+version = "0.1.0"
+description = "An agent that learns unfamiliar browser games in real time (Kaggle: Generalist Gaming Agent)"
+readme = "README.md"
+authors = [
+    { name = "Ignasi Alemany", email = "59746390+ignasiialemany@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.2",
+    "kaggle>=2.2.5",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "playwright==1.60.0",
+    "six>=1.17.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+kaggle-gaming-agent = "kaggle_gaming_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+vlm = [
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.27.1",
+]

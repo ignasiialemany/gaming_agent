@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Competition data: restored by scripts/setup_data.sh.
+# The rules (section B.4.b) forbid sharing it with non-participants.
+/generalist-gaming-agent.zip
+/__init__.py
+/assets/
+/assets.sha256
+/dataset_provenance.json
+/games.json
+/gga/
+/kaggle_evaluation/
+/kit/
+/submission/
+
+# Local run artifacts (videos, frames, logs)
+/runs/
